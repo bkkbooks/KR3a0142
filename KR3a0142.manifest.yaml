@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR3a0142/v1
+canonical_location: https://kanripo.org/bkk/KR3a0142/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 世要論一卷
+  identifiers:
+    krp: KR3a0142
+  tags:
+    kr-categories: KR3a
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR3a0142.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR3a0142_001.yaml, hash: 'sha256:993a225eb3ff9abc78da7d8bd2bfce1652854f86345f8483232a97a977b8dded'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3a0142_001.markers.yaml, hash: 'sha256:26f4a8f456907373ea5521dc04b1e875130929989165ec1ac094a08d0093a90a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3a0142_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 1194
+  label: 世要論
+  type: section
+  level: 1
+hash: sha256:ece33dd7aa840e786e3b79b523571d8183d97dfb60f9ad79839281d2a54c0635
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
