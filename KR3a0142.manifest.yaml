@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3a0142_001.yaml, hash: 'sha256:993a225eb3ff9abc78da7d8bd2bfce1652854f86345f8483232a97a977b8dded'}
+  - {seq: 1, filename: KR3a0142_001.yaml, hash: 'sha256:ab97eedc29ae9bd2727632aa3d8dc8977c7365735ff0b2fb0d21711ed8c7faad'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3a0142_001.markers.yaml, hash: 'sha256:26f4a8f456907373ea5521dc04b1e875130929989165ec1ac094a08d0093a90a'}
+  - {seq: 1, role: markers, filename: assets/KR3a0142_001.markers.yaml, hash: 'sha256:f5c392ac3d2e96799af73d9975c43417c453f028f4df745fcf5329893efc4ce1'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 世要論
   type: section
   level: 1
-hash: sha256:ece33dd7aa840e786e3b79b523571d8183d97dfb60f9ad79839281d2a54c0635
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:c4b1bd85ebe7c42aff20e1f8f47b0767cd370d41cf32c368ed4f117c835960f4
